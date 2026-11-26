@@ -6,17 +6,11 @@ scripts/github.txt, or .setup/scripts/project.R instead. -->
 # ijapesigan/torch
 
 <!-- badges: start -->
-
-[![Docker Build and Push
-\[amd64\]](https://github.com/ijapesigan/docker-torch/actions/workflows/docker-build-push-amd64-only.yml/badge.svg)](https://github.com/ijapesigan/docker-torch/actions/workflows/docker-build-push-amd64-only.yml)
-[![Docker Build and Push Torch \[amd64\]
-(Daily)](https://github.com/ijapesigan/docker-torch/actions/workflows/docker-build-push-daily-amd64-only-torch.yml/badge.svg)](https://github.com/ijapesigan/docker-torch/actions/workflows/docker-build-push-daily-amd64-only-torch.yml)
-[![Make
-Project](https://github.com/ijapesigan/docker-torch/actions/workflows/make.yml/badge.svg)](https://github.com/ijapesigan/docker-torch/actions/workflows/make.yml)
-[![Non-ASCII
-Check](https://github.com/ijapesigan/docker-torch/actions/workflows/non-ascii-check.yml/badge.svg)](https://github.com/ijapesigan/docker-torch/actions/workflows/non-ascii-check.yml)
-[![Shell
-Check](https://github.com/ijapesigan/docker-torch/actions/workflows/shellcheck.yml/badge.svg)](https://github.com/ijapesigan/docker-torch/actions/workflows/shellcheck.yml)
+[![Make Project](https://github.com/ijapesigan/docker-torch/actions/workflows/make.yml/badge.svg)](https://github.com/ijapesigan/docker-torch/actions/workflows/make.yml)
+[![Docker Build and Push [amd64]](https://github.com/ijapesigan/docker-torch/actions/workflows/docker-build-push-amd64-only.yml/badge.svg)](https://github.com/ijapesigan/docker-torch/actions/workflows/docker-build-push-amd64-only.yml)
+[![Docker Build and Push Torch [amd64] (Daily)](https://github.com/ijapesigan/docker-torch/actions/workflows/docker-build-push-daily-amd64-only-torch.yml/badge.svg)](https://github.com/ijapesigan/docker-torch/actions/workflows/docker-build-push-daily-amd64-only-torch.yml)
+[![Non-ASCII Check](https://github.com/ijapesigan/docker-torch/actions/workflows/non-ascii-check.yml/badge.svg)](https://github.com/ijapesigan/docker-torch/actions/workflows/non-ascii-check.yml)
+[![Shell Check](https://github.com/ijapesigan/docker-torch/actions/workflows/shellcheck.yml/badge.svg)](https://github.com/ijapesigan/docker-torch/actions/workflows/shellcheck.yml)
 <!-- badges: end -->
 
 ## Description

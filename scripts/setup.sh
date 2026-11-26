@@ -13,10 +13,11 @@ else
     echo "GITHUB_PAT NOT set"
 fi
 
-
+bash rproject_sys.sh
+bash rproject.sh
 bash install-cran.sh
 bash torch.sh
-bash rproject.sh
+bash install-github.sh
 bash custom.sh
 bash check.sh
 bash post.sh
